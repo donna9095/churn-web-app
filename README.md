@@ -34,4 +34,4 @@ customer-churn-dashboard/
 └── README.md
 
 ## 👤 Author
-manu
+Donna sarah jacob
